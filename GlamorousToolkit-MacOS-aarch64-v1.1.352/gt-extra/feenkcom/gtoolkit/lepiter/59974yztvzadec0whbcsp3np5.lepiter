@@ -1,0 +1,1658 @@
+{
+	"__schema" : "4.1",
+	"__type" : "page",
+	"children" : {
+		"__type" : "snippets",
+		"items" : [
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2021-06-05T20:08:13.158955+02:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-03-24T15:42:37.112696+01:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "lHXAbGqADQCvQVW0CHfMWA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "This [[Wardley Map]] provides an overview of the key elements of how [[Moldable Development]]supports decision making at both technical and business level."
+			},
+			{
+				"__type" : "wardleyMap",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-09-01T12:19:52.548988+02:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-09-01T12:19:52.548988+02:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "50TL3W3dDQCy+TsUA1Xbrg=="
+				},
+				"wardleyMapDictionary" : {
+					"edges" : [
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "83d38fe7-6ddd-0d00-b337-76780355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "c1d38fe7-6ddd-0d00-b33c-f61c0355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "b4d38fe7-6ddd-0d00-b33b-6f480355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "77d38fe7-6ddd-0d00-b336-ade00355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "77d38fe7-6ddd-0d00-b336-ade00355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "cdd38fe7-6ddd-0d00-b33d-c1300355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "a8d38fe7-6ddd-0d00-b33a-95560355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "83d38fe7-6ddd-0d00-b337-76780355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "30d38fe7-6ddd-0d00-b331-3aa80355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "e8d28fe7-6ddd-0d00-b32e-458e0355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.0,
+								"green" : 0.0,
+								"red" : 0.0
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "47d38fe7-6ddd-0d00-b333-e6990355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "30d38fe7-6ddd-0d00-b331-3aa80355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.0,
+								"green" : 0.0,
+								"red" : 0.0
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "3bd38fe7-6ddd-0d00-b332-118b0355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "30d38fe7-6ddd-0d00-b331-3aa80355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "c1d38fe7-6ddd-0d00-b33c-f61c0355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "1fd48fe7-6ddd-0d00-b343-5f480355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "cdd38fe7-6ddd-0d00-b33d-c1300355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "11d48fe7-6ddd-0d00-b342-bdd60355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 1.0,
+								"green" : 0.030303030303030304,
+								"red" : 0.030303030303030304
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "f5d38fe7-6ddd-0d00-b340-d2320355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "dad38fe7-6ddd-0d00-b33e-39e20355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "02d48fe7-6ddd-0d00-b341-106a0355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "e7d38fe7-6ddd-0d00-b33f-5fc20355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "02d48fe7-6ddd-0d00-b341-106a0355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "1b81dfaa-5adf-0d00-9d45-ef530ce73cde"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "11d48fe7-6ddd-0d00-b342-bdd60355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "02d48fe7-6ddd-0d00-b341-106a0355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 1.0,
+								"green" : 0.030303030303030304,
+								"red" : 0.030303030303030304
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "f5d38fe7-6ddd-0d00-b340-d2320355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "1fd48fe7-6ddd-0d00-b343-5f480355dbae"
+							},
+							"width" : 1.0
+						},
+						{
+							"arrow" : false,
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.0,
+								"green" : 0.0,
+								"red" : 0.0
+							},
+							"from" : {
+								"__type" : "uuid",
+								"uuid" : "1aeddee7-6ddd-0d00-b344-8b020355dbae"
+							},
+							"label" : {
+								"is_visible" : false,
+								"text" : "Edge label",
+								"x" : 0.5,
+								"y" : 0.5
+							},
+							"to" : {
+								"__type" : "uuid",
+								"uuid" : "23d38fe7-6ddd-0d00-b330-f4270355dbae"
+							},
+							"width" : 1.0
+						}
+					],
+					"nodes" : [
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "99d18fe7-6ddd-0d00-b32c-afb90355dbae"
+							},
+							"label" : {
+								"text" : "EXPLORATION",
+								"x" : 0.5833333333333334,
+								"y" : -0.75
+							},
+							"pipeline" : {
+								"inner_nodes" : [
+									{
+										"__type" : "uuid",
+										"uuid" : "77d38fe7-6ddd-0d00-b336-ade00355dbae"
+									},
+									{
+										"__type" : "uuid",
+										"uuid" : "83d38fe7-6ddd-0d00-b337-76780355dbae"
+									}
+								],
+								"is_visible" : true,
+								"x" : 0.26,
+								"y" : 0.76
+							},
+							"width" : 12,
+							"x" : 0.56,
+							"y" : 0.25153613136273206
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "e8d28fe7-6ddd-0d00-b32e-458e0355dbae"
+							},
+							"label" : {
+								"text" : "ASSESSMENT",
+								"x" : 4.583333333333333,
+								"y" : -0.75
+							},
+							"pipeline" : {
+								"inner_nodes" : [
+									{
+										"__type" : "uuid",
+										"uuid" : "a8d38fe7-6ddd-0d00-b33a-95560355dbae"
+									},
+									{
+										"__type" : "uuid",
+										"uuid" : "b4d38fe7-6ddd-0d00-b33b-6f480355dbae"
+									}
+								],
+								"is_visible" : true,
+								"x" : 0.32,
+								"y" : 0.72
+							},
+							"width" : 12,
+							"x" : 0.52,
+							"y" : 0.15000000000000002
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "08d38fe7-6ddd-0d00-b32f-70030355dbae"
+							},
+							"label" : {
+								"text" : "CONVERSATION",
+								"x" : 0.5,
+								"y" : -0.75
+							},
+							"pipeline" : {
+								"inner_nodes" : [
+									{
+										"__type" : "uuid",
+										"uuid" : "c1d38fe7-6ddd-0d00-b33c-f61c0355dbae"
+									},
+									{
+										"__type" : "uuid",
+										"uuid" : "cdd38fe7-6ddd-0d00-b33d-c1300355dbae"
+									}
+								],
+								"is_visible" : true,
+								"x" : 0.31,
+								"y" : 0.68
+							},
+							"width" : 12,
+							"x" : 0.56,
+							"y" : 0.36183738501073903
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 1.0,
+								"green" : 0.030303030303030304,
+								"red" : 0.030303030303030304
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "23d38fe7-6ddd-0d00-b330-f4270355dbae"
+							},
+							"label" : {
+								"text" : "DEVELOPMENT EXPERIENCE",
+								"x" : -2.8333333333333335,
+								"y" : -1.3333333333333333
+							},
+							"pipeline" : {
+								"inner_nodes" : [
+									{
+										"__type" : "uuid",
+										"uuid" : "dad38fe7-6ddd-0d00-b33e-39e20355dbae"
+									},
+									{
+										"__type" : "uuid",
+										"uuid" : "e7d38fe7-6ddd-0d00-b33f-5fc20355dbae"
+									},
+									{
+										"__type" : "uuid",
+										"uuid" : "1b81dfaa-5adf-0d00-9d45-ef530ce73cde"
+									}
+								],
+								"is_visible" : true,
+								"x" : 0.5078431372549019,
+								"y" : 0.6664052287581699
+							},
+							"width" : 12,
+							"x" : 0.6404575163398692,
+							"y" : 0.8006086579119771
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "30d38fe7-6ddd-0d00-b331-3aa80355dbae"
+							},
+							"label" : {
+								"text" : "Decision",
+								"x" : 3.9166666666666665,
+								"y" : 0.5833333333333334
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.52,
+							"y" : 0.07999999999999996
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.0,
+								"green" : 0.0,
+								"red" : 0.0
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "3bd38fe7-6ddd-0d00-b332-118b0355dbae"
+							},
+							"label" : {
+								"text" : "Business",
+								"x" : -0.16666666666666666,
+								"y" : -1.0833333333333333
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.46,
+							"y" : 0.040000000000000036
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.0,
+								"green" : 0.0,
+								"red" : 0.0
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "47d38fe7-6ddd-0d00-b333-e6990355dbae"
+							},
+							"label" : {
+								"text" : "Engineering",
+								"x" : 0.16666666666666666,
+								"y" : -0.9166666666666666
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.57,
+							"y" : 0.040000000000000036
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 1.0,
+								"green" : 0.030303030303030304,
+								"red" : 0.030303030303030304
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "53d38fe7-6ddd-0d00-b334-71c90355dbae"
+							},
+							"label" : {
+								"text" : "SYNTHETIZATION",
+								"x" : -0.4166666666666667,
+								"y" : -0.6666666666666666
+							},
+							"pipeline" : {
+								"inner_nodes" : [
+									{
+										"__type" : "uuid",
+										"uuid" : "f5d38fe7-6ddd-0d00-b340-d2320355dbae"
+									},
+									{
+										"__type" : "uuid",
+										"uuid" : "02d48fe7-6ddd-0d00-b341-106a0355dbae"
+									}
+								],
+								"is_visible" : true,
+								"x" : 0.3411342592592592,
+								"y" : 0.6541770573566086
+							},
+							"width" : 12,
+							"x" : 0.5900000000000001,
+							"y" : 0.6741201141510327
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 1.0,
+								"green" : 0.030303030303030304,
+								"red" : 0.030303030303030304
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "5fd38fe7-6ddd-0d00-b335-5aab0355dbae"
+							},
+							"label" : {
+								"text" : "INFORMATION",
+								"x" : -0.5,
+								"y" : -0.75
+							},
+							"pipeline" : {
+								"inner_nodes" : [
+									{
+										"__type" : "uuid",
+										"uuid" : "11d48fe7-6ddd-0d00-b342-bdd60355dbae"
+									},
+									{
+										"__type" : "uuid",
+										"uuid" : "1fd48fe7-6ddd-0d00-b343-5f480355dbae"
+									}
+								],
+								"is_visible" : true,
+								"x" : 0.286078431372549,
+								"y" : 0.7860784313725491
+							},
+							"width" : 12,
+							"x" : 0.5360784313725491,
+							"y" : 0.5382396859084043
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "77d38fe7-6ddd-0d00-b336-ade00355dbae"
+							},
+							"label" : {
+								"text" : "Ad hoc",
+								"x" : 3.6666666666666665,
+								"y" : 0.4166666666666667
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.75,
+							"y" : 0.25153613136273206
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "83d38fe7-6ddd-0d00-b337-76780355dbae"
+							},
+							"label" : {
+								"text" : "Moldable Development",
+								"x" : -7.0,
+								"y" : 0.4166666666666667
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.27,
+							"y" : 0.25153613136273206
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "a8d38fe7-6ddd-0d00-b33a-95560355dbae"
+							},
+							"label" : {
+								"text" : "Hypothesis driven",
+								"x" : -5.833333333333333,
+								"y" : 0.4166666666666667
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.33,
+							"y" : 0.15000000000000002
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "b4d38fe7-6ddd-0d00-b33b-6f480355dbae"
+							},
+							"label" : {
+								"text" : "Gut feel driven",
+								"x" : 6.0,
+								"y" : 0.5
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.71,
+							"y" : 0.15000000000000002
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.030303030303030304,
+								"green" : 0.030303030303030304,
+								"red" : 1.0
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "c1d38fe7-6ddd-0d00-b33c-f61c0355dbae"
+							},
+							"label" : {
+								"text" : "Model centric",
+								"x" : -4.75,
+								"y" : 0.3333333333333333
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.32,
+							"y" : 0.36183738501073903
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "cdd38fe7-6ddd-0d00-b33d-c1300355dbae"
+							},
+							"label" : {
+								"text" : "\"Data centric\"",
+								"x" : 5.416666666666667,
+								"y" : 0.4166666666666667
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.67,
+							"y" : 0.36183738501073903
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 1.0,
+								"green" : 0.030303030303030304,
+								"red" : 0.030303030303030304
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "dad38fe7-6ddd-0d00-b33e-39e20355dbae"
+							},
+							"label" : {
+								"text" : "Composable micro tools",
+								"x" : 8.083333333333334,
+								"y" : 0.5
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.6564052287581699,
+							"y" : 0.8006086579119771
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "e7d38fe7-6ddd-0d00-b33f-5fc20355dbae"
+							},
+							"label" : {
+								"text" : "Monolithic tools",
+								"x" : -5.25,
+								"y" : 0.5833333333333334
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.5178431372549019,
+							"y" : 0.8006086579119771
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 1.0,
+								"green" : 0.030303030303030304,
+								"red" : 0.030303030303030304
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "f5d38fe7-6ddd-0d00-b340-d2320355dbae"
+							},
+							"label" : {
+								"text" : "Specific coding",
+								"x" : 5.833333333333333,
+								"y" : 0.4166666666666667
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.6441770573566086,
+							"y" : 0.6741201141510327
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "02d48fe7-6ddd-0d00-b341-106a0355dbae"
+							},
+							"label" : {
+								"text" : "Manual inspection",
+								"x" : -6.0,
+								"y" : 0.5
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.35113425925925923,
+							"y" : 0.6741201141510327
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "11d48fe7-6ddd-0d00-b342-bdd60355dbae"
+							},
+							"label" : {
+								"text" : "Manual views",
+								"x" : -4.833333333333333,
+								"y" : 0.4166666666666667
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.296078431372549,
+							"y" : 0.5382396859084043
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 1.0,
+								"green" : 0.030303030303030304,
+								"red" : 0.030303030303030304
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "1fd48fe7-6ddd-0d00-b343-5f480355dbae"
+							},
+							"label" : {
+								"text" : "Generated views",
+								"x" : 6.333333333333333,
+								"y" : 0.5
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.7760784313725491,
+							"y" : 0.5382396859084043
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.0,
+								"green" : 0.0,
+								"red" : 0.0
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "1aeddee7-6ddd-0d00-b344-8b020355dbae"
+							},
+							"label" : {
+								"text" : "System",
+								"x" : 0.5,
+								"y" : 2.0
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.6388020833333333,
+							"y" : 0.9207712511795358
+						},
+						{
+							"color" : {
+								"alpha" : 1.0,
+								"blue" : 0.7497556207233627,
+								"green" : 0.7497556207233627,
+								"red" : 0.7497556207233627
+							},
+							"evolve" : {
+								"is_visible" : false
+							},
+							"height" : 12,
+							"id" : {
+								"__type" : "uuid",
+								"uuid" : "1b81dfaa-5adf-0d00-9d45-ef530ce73cde"
+							},
+							"label" : {
+								"text" : "Plugin-based tools",
+								"x" : 2.8333333333333335,
+								"y" : 2.0
+							},
+							"pipeline" : {
+								"is_visible" : false
+							},
+							"width" : 12,
+							"x" : 0.5681525735294117,
+							"y" : 0.8006086579119771
+						}
+					],
+					"title" : {
+						"is_visible" : true,
+						"text" : "Moldable Development"
+					}
+				},
+				"snippetHeight" : 678
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-09-01T12:31:12.789817+02:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-09-01T12:34:40.406752+02:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "/0J2D27dDQC4hbKpA1Xbrg=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "It all starts with a decision about a system which can concern anything, from a narrow technical detail to a broad business concern. Regardless of the scope, every such challenge relates to the system. Decisions need assessment which rely on explorations. Explorations is enabled by conversations, either between humans or between humans and the system, which entail information. Any information can be gathered from a system through a development experience that allow us to synthesize it by using concrete tools out of the system."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-09-01T12:27:19.513646+02:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-09-01T12:32:21.076277+02:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "pMOOAW7dDQCzWvvwA1Xbrg=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "The core proposition of [[Moldable Development]]revolves around replacing manual views created through manual inspection by views generated automatically, yet are specific to the problem. It's much like data science, only applied to software."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-09-01T12:27:22.256706+02:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-09-01T12:29:55.72795+02:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "65y4AW7dDQCzZtjxA1Xbrg=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "This is important because of two reasons. First, we replace the single largest cost and the greatest source for unnecessary risk. {{gtPage:Developers spend most of their time figuring systems out|db=2j9m7db2i4oz116bexd7wbdxo|label=Developers alone spend more than half of their time reading}} through the system, but your system is too large to be understood manually. As a consequence, pictures produced manually do not reflect the reality of the system. They constitute beliefs rather than accurate engineering tools. And beliefs are not appropriate for any decision making."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-09-01T12:24:37.311525+02:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-09-01T12:30:53.159893+02:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "VL/j923dDQCzSkNAA1Xbrg=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "Second, automating how information is gathered from the system reduces risks and frees energy that can be used for experimenting and acting. Once you can get answers quickly from a system, a new set of practices is made possible, collectively known as [[Moldable Development]], that supports hypothesis-driven decisions for every single problem related to a software systems."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:39:04.912343+01:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2025-12-16T17:46:32.173135+01:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "RUll9JbGDQCc+c1+C8tmfA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "Creating contextual tools can only happen through specific coding. To make this economically viable, we need tools that can be quickly put together in context. A moldable development environment stands in contrast to the institutionalized rigid ones in use today in that custom tools can be created quickly and during development."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:39:27.673873+01:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:45:43.902037+01:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "2JrA9ZbGDQCdBjrRC8tmfA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "\"Why do you call existing tools rigid? Don't they have plugin mechanisms?\""
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:41:10.376828+01:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:45:51.829274+01:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "u647lWqADQCwVkeACHfMWA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "Many environments offer some extensibility, but the emphasis is on *some*. There is a large difference between *some* problems and *all* problems. Moldable Development is applicable to every problem, from the narrowest technical issues, to the broadest strategic ones. As long as a decision refers to a system, it needs accurate and timely information about that system. You can get to this accurate information only by embedding the creation of tools in the development flow."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:45:52.516878+01:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:46:18.572768+01:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "H9ewDJfGDQCfoM8nC8tmfA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "The principle is that whenever a problem is not comfortable enough, you build a tool that makes it comfortable. This can happen multiple times a day even for a single developer. To put it in perspective, in a typical IDE today, you might have dozens of extensions. When practicing [[Moldable Development]], you can easily get to thousands of tools per system."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:45:52.655854+01:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:46:35.835489+01:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "jfayDJfGDQCfpMbrC8tmfA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "\"Thousands of tools per system?\""
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:45:52.819093+01:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:46:42.032987+01:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "/3C1DJfGDQCfqP0CC8tmfA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "Yes. These tools offer contextual views that summarize parts of the system from some perspectives. The availability of contextual views on demand changes decision making fundamentally, and with it, the very act of programming."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:46:40.752377+01:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:47:16.975418+01:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "9NqQD5fGDQCfwV8YC8tmfA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "\"But who creates all those tools?\""
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:46:46.405027+01:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2024-10-30T13:36:55.028991+01:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "cHpllmqADQCwWCGNCHfMWA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "Moldable Development involves two distinct roles, each with its own set of skills. [[Facilitator]] (in blue on the map) is a technical role that is concerned with the technical part of building tools. But that alone is not enough. [[Stakeholder]] (in red) is at least as important. Tools are only meaningful when they relate to a question or hypothesis that is tied to value and when the answers lead to concrete decisions and follow up actions. That's the job of the stakeholder."
+			},
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2023-11-15T19:53:58.775286+01:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2025-12-16T17:46:39.14282+01:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "dVyTl2qADQCwXBbhCHfMWA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "Replacing manual inspection through generated contextual views introduces a new feedback loop through which people can make decisions based on accurate information about their system. Beside the associated skills and moldable development environment, this feedback loop also enables new processes."
+			}
+		]
+	},
+	"createEmail" : {
+		"__type" : "email",
+		"emailString" : "<unknown>"
+	},
+	"createTime" : {
+		"__type" : "time",
+		"time" : {
+			"__type" : "dateAndTime",
+			"dateAndTimeString" : "2021-06-05T20:07:56.634172+02:00"
+		}
+	},
+	"editEmail" : {
+		"__type" : "email",
+		"emailString" : "<unknown>"
+	},
+	"editTime" : {
+		"__type" : "time",
+		"time" : {
+			"__type" : "dateAndTime",
+			"dateAndTimeString" : "2021-06-05T20:07:56.634172+02:00"
+		}
+	},
+	"pageType" : {
+		"__type" : "namedPage",
+		"title" : "Mapping Moldable Development"
+	},
+	"uid" : {
+		"__type" : "uuid",
+		"uuid" : "b9c3bf6c-6a80-0d00-af40-4dcf0877cc58"
+	}
+}

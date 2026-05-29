@@ -1,0 +1,21 @@
+{
+  "name": "jslink",
+  "version": "0.1.0",
+  "description": "node.js server for Pharo JSLink",
+  "repository": "https://github.com/feenkcom/JSLink",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bent": "^7.0.6",
+    "express": "^4.17.1",
+    "uuid": "^3.4.0",
+    "winston": "^3.2.1"
+  },
+  "devDependencies": {
+    "jest": "^25.1.0"
+  }
+}
